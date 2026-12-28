@@ -268,9 +268,10 @@ public partial class App : Application
                 item.Gesture = new KeyGesture(Key.OemComma, KeyModifiers.Meta);
             }
 
-            // show only the licensing item matching the current license state
-            if (langId == LangId.Menu_MnuUpgradeLicense) item.IsVisible = !Core.IsProEnabled;
-            else if (langId == LangId.Menu_MnuManageLicense) item.IsVisible = Core.IsProEnabled;
+            if (langId == LangId.Menu_MnuUpgradeLicense || langId == LangId.Menu_MnuManageLicense)
+            {
+                item.IsVisible = false;
+            }
         }
     }
 

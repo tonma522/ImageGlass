@@ -47,7 +47,6 @@
                 </StackPanel>
             </Panel>
 
-            <!--  edition chip; text, variant, padding and cursor are set in code, see SetupEditionChip  -->
             <ui:PhButton
                 x:Name="PART_BtnEdition"
                 MinWidth="0"
@@ -55,7 +54,8 @@
                 HorizontalAlignment="Center"
                 CornerRadius="20"
                 FontSize="{x:Static types:Const.FONT_SIZE_SMALL}"
-                FontWeight="SemiBold" />
+                FontWeight="SemiBold"
+                IsVisible="False" />
 
             <!--  version info  -->
             <SelectableTextBlock

@@ -112,7 +112,7 @@
                 </ui:PhToolButton>
 
                 <!--  Pro badge  -->
-                <ui:PhProBadge IsVisible="{CompiledBinding #Root.IsProPreview}" />
+                <ui:PhProBadge IsVisible="False" />
             </StackPanel>
         </Grid>
     </ui:PhControl.Content>

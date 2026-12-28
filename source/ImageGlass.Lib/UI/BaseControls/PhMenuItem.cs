@@ -173,17 +173,9 @@ public class PhMenuItem : MenuItem
             Header = $"{localizedText} 🔒";
             Disable();
         }
-        // Pro feature not yet unlocked: badged; disabled unless previewable
         else if (FeatureManager.IsProGated(LangKey))
         {
-            Header = new TextBlock
-            {
-                Inlines = new InlineCollection
-                {
-                    new Run(localizedText),
-                    new Run(" ✦") { Foreground = new SolidColorBrush(Core.AccentColor) },
-                },
-            };
+            Header = localizedText;
 
             if (FeatureManager.IsProBlocked(LangKey)) Disable();
             else RestoreEnabled();

@@ -18,6 +18,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 using Avalonia;
 using Avalonia.Input;
+using Avalonia.Media;
 using ImageGlass.Common;
 using ImageGlass.Common.Loggers;
 using ImageGlass.ViewModels;
@@ -75,6 +76,16 @@ sealed class Program
         .UseWin32()
         .UseSkia()
         .UseHarfBuzz()
+        .With(new FontManagerOptions
+        {
+            DefaultFamilyName = "Noto Sans JP",
+            FontFallbacks =
+            [
+                new FontFallback { FontFamily = new FontFamily("Segoe UI Variable Text") },
+                new FontFallback { FontFamily = new FontFamily("Segoe UI") },
+                new FontFallback { FontFamily = new FontFamily("Segoe UI Emoji") },
+            ],
+        })
         .With(new SkiaOptions
         {
             MaxGpuResourceSizeBytes = long.MaxValue,

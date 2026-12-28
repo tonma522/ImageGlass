@@ -673,10 +673,9 @@ public static class Core
     {
         if (Application.Current is not App app) return;
 
-        // 1. use modern Segoe UI font
-        if (FontManager.Current.DefaultFontFamily.Name.Equals("Segoe UI"))
+        if (BHelper.OS == OSType.Windows)
         {
-            var fm = FontFamily.Parse("Segoe UI Variable Text");
+            var fm = FontFamily.Parse("Noto Sans JP, Segoe UI Variable Text, Segoe UI");
             Resx.Set(ResxId.ContentControlThemeFontFamily, fm);
         }
 

@@ -138,7 +138,7 @@ public abstract class SettingsPageView : PhControl
     {
         if (!Config.IsConfigProGated(id)) return;
 
-        if (badge is not null) badge.IsVisible = true;
+        if (badge is not null) badge.IsVisible = false;
 
         foreach (var input in inputs)
         {

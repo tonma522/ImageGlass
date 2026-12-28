@@ -550,13 +550,13 @@
                                     <ui:PhMenuItem
                                         x:Name="PART_MnuUpgradeLicense"
                                         Click="MainMenuItem_Click"
+                                        IsVisible="False"
                                         LangKey="Menu_MnuUpgradeLicense" />
                                     <ui:PhMenuItem
                                         x:Name="PART_MnuManageLicense"
                                         Click="MainMenuItem_Click"
+                                        IsVisible="False"
                                         LangKey="Menu_MnuManageLicense" />
-
-                                    <ui:PhMenuItem Header="-" />
 
                                     <ui:PhMenuItem Click="MainMenuItem_Click" LangKey="_CheckForUpdate" />
                                     <ui:PhMenuItem Click="MainMenuItem_Click" LangKey="Menu_MnuQuickSetup" />
