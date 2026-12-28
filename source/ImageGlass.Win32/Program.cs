@@ -79,12 +79,12 @@ sealed class Program
         .With(new FontManagerOptions
         {
             DefaultFamilyName = "Noto Sans JP",
-            FontFallbacks =
-            [
+            FontFallbacks = new FontFallback[]
+            {
                 new FontFallback { FontFamily = new FontFamily("Segoe UI Variable Text") },
                 new FontFallback { FontFamily = new FontFamily("Segoe UI") },
                 new FontFallback { FontFamily = new FontFamily("Segoe UI Emoji") },
-            ],
+            },
         })
         .With(new SkiaOptions
         {
